@@ -75,6 +75,7 @@ export const EXPERIENCES: Experience[] = [
           "Teamwork",
           "Research",
           "Strapi CMS",
+          "OpenSearch",
           "Python",
           "LLMs",
         ],

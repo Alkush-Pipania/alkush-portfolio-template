@@ -27,8 +27,8 @@ export const USER = {
     },
     {
       title: "Ex-Full Stack Developer",
-      company: "TECHYWEB SOLUTIONS Inc.",
-      website: "https://www.techywebsolutions.com/",
+      company: "Webability",
+      website: "https://www.webability.io/",
     },
   ],
 
