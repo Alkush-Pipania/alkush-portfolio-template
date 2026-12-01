@@ -6,10 +6,21 @@ export const EXPERIENCES: Experience[] = [
     companyName: "TwoSpoon",
     positions: [
       {
+        id: "twospoon-swe-2026",
+        title: "Software Engineer",
+        employmentPeriod: {
+          start: "07.2026",
+        },
+        employmentType: "Full-time",
+        icon: "code",
+        isExpanded: true,
+      },
+      {
         id: "twospoon-sde-intern-2026",
         title: "Software Development Intern",
         employmentPeriod: {
           start: "03.2026",
+          end: "06.2026",
         },
         employmentType: "Internship",
         icon: "code",

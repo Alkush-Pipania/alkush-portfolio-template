@@ -21,7 +21,7 @@ export const USER = {
   jobTitle: "Full Stack Developer",
   jobs: [
     {
-      title: "Software Development Intern",
+      title: "Software Engineer",
       company: "TwoSpoon",
       website: "https://twospoon.ai/",
     },
